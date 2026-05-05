@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- Halaman detail film menampilkan informasi film, trailer, dan formulir review. -->
+<html lang="id">
+<head>
+  <!-- Deklarasi encoding karakter untuk halaman. -->
+  <meta charset="UTF-8">
+  <!-- Mengatur viewport agar halaman responsif di perangkat mobile. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Film - CineRate</title>
+  <!-- Menghubungkan stylesheet utama. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="detail">
+  <!-- Header dengan logo dan navigasi utama. -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="CineRate Home">
+      <img src="Aset/LOGO/logo cinerate.jpg" alt="Logo CineRate">
+      <span>CineRate</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html">Home</a>
+      <a href="kategori.html">Kategori</a>
+      <a href="watchlist.html">Watchlist</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="auth-links" id="authLinks">
+    </div>
+  </header>
+
+  <main class="detail-page">
+    <!-- Bagian hero detail film yang diisi dinamis via JavaScript. -->
+    <section id="detailFilm" class="detail-hero" aria-label="Detail film"></section>
+
+    <!-- Bagian trailer film. -->
+    <section class="detail-section" aria-labelledby="trailerTitle">
+      <h2 id="trailerTitle">TRAILER</h2>
+      <div class="trailer-box">
+        <iframe id="trailerFrame" title="Trailer film" src="" allowfullscreen></iframe>
+      </div>
+      <a id="trailerLink" class="trailer-link" href="#" target="_blank" rel="noopener">Buka trailer di YouTube</a>
+    </section>
+
+    <!-- Bagian review dan rating pengguna. -->
+    <section class="detail-section review-section" aria-labelledby="reviewTitle">
+      <h2 id="reviewTitle">RATING & REVIEW</h2>
+
+      <div class="review-form">
+        <p class="review-label">Rating Kamu</p>
+        <div class="star-rating" aria-label="Rating">
+          <input type="radio" id="rating1" name="reviewRating" value="1">
+          <label for="rating1">&#9733;</label>
+          <input type="radio" id="rating2" name="reviewRating" value="2">
+          <label for="rating2">&#9733;</label>
+          <input type="radio" id="rating3" name="reviewRating" value="3">
+          <label for="rating3">&#9733;</label>
+          <input type="radio" id="rating4" name="reviewRating" value="4">
+          <label for="rating4">&#9733;</label>
+          <input type="radio" id="rating5" name="reviewRating" value="5" checked>
+          <label for="rating5">&#9733;</label>
+        </div>
+
+        <label for="reviewText">Review Kamu</label>
+        <textarea id="reviewText" placeholder="Tulis pendapat kamu tentang film ini..."></textarea>
+
+        <button type="button" onclick="addReview()">Submit Review</button>
+      </div>
+
+      <!-- Container yang menampung daftar review yang dimuat melalui JavaScript. -->
+      <div id="reviewList" class="review-list"></div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>&copy; 2026 CineRate</p>
+  </footer>
+
+  <!-- Skrip aplikasi JavaScript utama. -->
+  <script src="JavaScript/app.js"></script>
+</body>
+</html>

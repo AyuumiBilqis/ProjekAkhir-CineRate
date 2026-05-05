@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!-- Halaman login pengguna CineRate. -->
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - CineRate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header login-header">
+    <a class="brand" href="index.html" aria-label="CineRate Home">
+      <img src="Aset/LOGO/logo cinerate.jpg" alt="Logo CineRate">
+      <span>CineRate</span>
+    </a>
+
+    <nav class="main-nav login-nav" aria-label="Navigasi utama">
+      <a href="index.html">Home</a>
+      <a href="watchlist.html">Watchlist</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="login-page">
+    <section class="login-panel" aria-label="Form login">
+      <div class="login-copy">
+        <h1>WELCOME BACK!</h1>
+        <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+      </div>
+
+      <p class="login-error" id="loginError" hidden>Username atau password salah.</p>
+
+      <form class="login-form" id="loginForm" action="PHP/login.php" method="post">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" placeholder="Username" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="*******" required>
+
+        <button type="submit">Login</button>
+      </form>
+    </section>
+
+    <section class="login-art" aria-hidden="true">
+      <img src="Aset/LOGO/logo cinerate.jpg" alt="">
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>&copy; 2026 CineRate</p>
+  </footer>
+
+</body>
+</html>

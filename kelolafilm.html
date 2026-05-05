@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kelola Film</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .add-btn {
+      display: inline-block;
+      margin-bottom: 15px;
+      padding: 10px 15px;
+      background: #28a745;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      padding: 12px;
+      border: 1px solid #ddd;
+      text-align: center;
+    }
+
+    th {
+      background: #2c2c2c;
+      color: #fff;
+    }
+
+    td img {
+      width: 80px;
+      border-radius: 6px;
+    }
+
+    .action a {
+      padding: 6px 12px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 14px;
+      margin: 0 3px;
+      display: inline-block;
+    }
+
+    .edit {
+      background: #ffc107;
+      color: #000;
+    }
+
+    .delete {
+      background: #dc3545;
+      color: #fff;
+    }
+
+    .action a:hover {
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Kelola Film</h1>
+
+  <a href="tambah.php" class="add-btn">+ Tambah Film</a>
+
+  <table>
+    <tr>
+      <th>No</th>
+      <th>Poster</th>
+      <th>Judul</th>
+      <th>Action</th>
+    </tr>
+
+    <!-- CONTOH DATA -->
+    <tr>
+      <td>1</td>
+      <td><img src="Aset/DRAMA KOREA/START UP.jpg"></td>
+      <td>Start Up</td>
+      <td class="action">
+        <a href="#" class="edit">Edit</a>
+        <a href="#" class="delete">Hapus</a>
+      </td>
+    </tr>
+
+    <tr>
+      <td>2</td>
+      <td><img src="Aset/DRAMA KOREA/VINCENZO.jpg"></td>
+      <td>Vincenzo</td>
+      <td class="action">
+        <a href="#" class="edit">Edit</a>
+        <a href="#" class="delete">Hapus</a>
+      </td>
+    </tr>
+
+  </table>
+</div>
+
+</body>
+</html>

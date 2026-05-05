@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- Halaman redirect sederhana: membawa pengguna langsung ke halaman dashboard admin PHP. -->
+<html lang="id">
+<head>
+  <!-- Karakter encoding halaman. -->
+  <meta charset="UTF-8">
+  <!-- Redirect otomatis ke PHP/dashboardadmin.php. -->
+  <meta http-equiv="refresh" content="0; url=PHP/dashboardadmin.php">
+  <title>Dashboard Admin - CineRate</title>
+</head>
+<body>
+  <!-- Script pengalihan cadangan jika meta refresh tidak berfungsi. -->
+  <script>window.location.href = "PHP/dashboardadmin.php";</script>
+  <!-- Teks fallback untuk pengguna jika redirect gagal. -->
+  <p>Masuk ke <a href="PHP/dashboardadmin.php">Dashboard Admin</a>.</p>
+</body>
+</html>
